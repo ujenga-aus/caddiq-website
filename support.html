@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — CaddiQ</title>
+  <meta name="description" content="Get help with CaddiQ. Contact support, browse FAQs, and report bugs." />
+  <meta name="theme-color" content="#1B2B4B" />
+
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: {
+      navy: { DEFAULT: '#1B2B4B', light: '#2A3F6B' },
+      sage: { DEFAULT: '#5A7A5A', dark: '#3D5C3D' },
+      gold: { DEFAULT: '#D4A853', light: '#E4C078' },
+      cream: { DEFAULT: '#FAF7F2', dark: '#F0EBE1' },
+    }, fontFamily: { sans: ['Inter','system-ui','sans-serif'] } } } };
+  </script>
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  </style>
+</head>
+
+<body class="bg-cream text-[#2C2C2C]">
+
+  <header class="bg-cream border-b border-cream-dark">
+    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-2.5">
+        <img src="/assets/logo.png" alt="CaddiQ" class="h-9 w-9 object-contain" />
+        <span class="font-bold text-lg text-navy tracking-tight">CaddiQ</span>
+      </a>
+      <a href="/" class="text-sm font-semibold text-navy/80 hover:text-navy">&larr; Back to home</a>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-6 py-16">
+    <h1 class="text-4xl md:text-5xl font-extrabold text-navy tracking-tight mb-3">Support</h1>
+    <p class="text-navy/70 text-lg mb-12">Help with CaddiQ — fast.</p>
+
+    <!-- CONTACT CARDS -->
+    <div class="grid sm:grid-cols-2 gap-4 mb-16">
+      <a href="mailto:support@caddiq.com.au" class="bg-white rounded-2xl p-6 border border-cream-dark hover:border-sage transition group">
+        <div class="w-11 h-11 rounded-xl bg-sage/10 flex items-center justify-center mb-4 group-hover:bg-sage/20 transition">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5A7A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </div>
+        <h3 class="font-bold text-navy mb-1">Email support</h3>
+        <p class="text-navy/70 text-sm">support@caddiq.com.au</p>
+        <p class="text-navy/50 text-xs mt-2">Replies within 1 business day</p>
+      </a>
+
+      <a href="mailto:bugs@caddiq.com.au" class="bg-white rounded-2xl p-6 border border-cream-dark hover:border-gold transition group">
+        <div class="w-11 h-11 rounded-xl bg-gold/15 flex items-center justify-center mb-4 group-hover:bg-gold/25 transition">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C4983F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M9 8h6l3 3v9a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-9z"/><path d="M3 13l3-2M21 13l-3-2M9 14h6M9 18h6"/></svg>
+        </div>
+        <h3 class="font-bold text-navy mb-1">Report a bug</h3>
+        <p class="text-navy/70 text-sm">bugs@caddiq.com.au</p>
+        <p class="text-navy/50 text-xs mt-2">Include device, iOS version, app version</p>
+      </a>
+    </div>
+
+    <!-- FAQ -->
+    <h2 class="text-2xl font-extrabold text-navy mb-6">Common questions</h2>
+
+    <div class="space-y-3 mb-16">
+
+      <details class="group bg-white rounded-2xl border border-cream-dark p-6">
+        <summary class="flex justify-between items-center font-bold text-navy cursor-pointer list-none">
+          The app says my swing video failed to upload
+          <span class="text-gold text-2xl group-open:rotate-45 transition-transform">+</span>
+        </summary>
+        <div class="mt-4 text-navy/70 leading-relaxed text-sm space-y-3">
+          <p>The most common causes:</p>
+          <ul class="list-disc pl-5 space-y-1">
+            <li><strong>Slow connection:</strong> CaddiQ needs about 5–15 MB per swing. Try Wi-Fi if mobile data is patchy.</li>
+            <li><strong>Video too long:</strong> swings should be under 10 seconds each. Re-record if your clip exceeds this.</li>
+            <li><strong>Background app refresh disabled:</strong> Settings &rarr; CaddiQ &rarr; Background App Refresh &rarr; ON.</li>
+          </ul>
+          <p>Still stuck? Email <a href="mailto:support@caddiq.com.au" class="text-sage underline">support@caddiq.com.au</a> with the session date and we'll investigate.</p>
+        </div>
+      </details>
+
+      <details class="group bg-white rounded-2xl border border-cream-dark p-6">
+        <summary class="flex justify-between items-center font-bold text-navy cursor-pointer list-none">
+          Camera setup tips for the best analysis
+          <span class="text-gold text-2xl group-open:rotate-45 transition-transform">+</span>
+        </summary>
+        <div class="mt-4 text-navy/70 leading-relaxed text-sm space-y-3">
+          <ul class="list-disc pl-5 space-y-1">
+            <li><strong>Distance:</strong> phone 3–4 metres from the ball.</li>
+            <li><strong>Height:</strong> waist height — use a tripod, golf bag, or any flat raised surface.</li>
+            <li><strong>Angle:</strong> face-on (perpendicular to your target line) or down-the-line (along your target line). Avoid angled views.</li>
+            <li><strong>Frame:</strong> your full body and the club head should be visible throughout the swing.</li>
+            <li><strong>Lighting:</strong> outdoor daylight is best. Avoid backlighting.</li>
+            <li><strong>Background:</strong> simple, contrasting backgrounds help analysis. Avoid busy backgrounds where possible.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="group bg-white rounded-2xl border border-cream-dark p-6">
+        <summary class="flex justify-between items-center font-bold text-navy cursor-pointer list-none">
+          How do I delete a session or my account?
+          <span class="text-gold text-2xl group-open:rotate-45 transition-transform">+</span>
+        </summary>
+        <div class="mt-4 text-navy/70 leading-relaxed text-sm space-y-3">
+          <p><strong>Delete a session:</strong> open the session from your home screen &rarr; tap the menu (&hellip;) in the top-right &rarr; Delete.</p>
+          <p><strong>Delete your account:</strong> Profile tab &rarr; Settings &rarr; Account &rarr; Delete Account. This permanently removes your sessions, profile and email within 30 days.</p>
+          <p>Need help? Email <a href="mailto:privacy@caddiq.com.au" class="text-sage underline">privacy@caddiq.com.au</a>.</p>
+        </div>
+      </details>
+
+      <details class="group bg-white rounded-2xl border border-cream-dark p-6">
+        <summary class="flex justify-between items-center font-bold text-navy cursor-pointer list-none">
+          Can I use CaddiQ indoors?
+          <span class="text-gold text-2xl group-open:rotate-45 transition-transform">+</span>
+        </summary>
+        <div class="mt-4 text-navy/70 leading-relaxed text-sm">
+          <p>Yes &mdash; ranges, indoor nets, and simulators all work. The same camera setup tips apply. Lighting matters more indoors; LED ceiling lights are usually fine.</p>
+        </div>
+      </details>
+
+      <details class="group bg-white rounded-2xl border border-cream-dark p-6">
+        <summary class="flex justify-between items-center font-bold text-navy cursor-pointer list-none">
+          What devices does CaddiQ support?
+          <span class="text-gold text-2xl group-open:rotate-45 transition-transform">+</span>
+        </summary>
+        <div class="mt-4 text-navy/70 leading-relaxed text-sm space-y-2">
+          <p><strong>iPhone:</strong> iPhone XR / XS or newer, running iOS 17 or later.</p>
+          <p><strong>iPad:</strong> supported as a viewing device for analysis. Camera capture is iPhone-first.</p>
+          <p><strong>Android:</strong> on the roadmap. Join the waitlist on the <a href="/" class="text-sage underline">homepage</a> to be notified.</p>
+        </div>
+      </details>
+
+      <details class="group bg-white rounded-2xl border border-cream-dark p-6">
+        <summary class="flex justify-between items-center font-bold text-navy cursor-pointer list-none">
+          I'm in TestFlight beta &mdash; how do I give feedback?
+          <span class="text-gold text-2xl group-open:rotate-45 transition-transform">+</span>
+        </summary>
+        <div class="mt-4 text-navy/70 leading-relaxed text-sm space-y-2">
+          <p>Two ways:</p>
+          <ul class="list-disc pl-5 space-y-1">
+            <li>Take a screenshot in the app and tap "Share Beta Feedback" in the screenshot menu.</li>
+            <li>Email us directly at <a href="mailto:beta@caddiq.com.au" class="text-sage underline">beta@caddiq.com.au</a>.</li>
+          </ul>
+          <p>Bug reports are most useful when they include device model, iOS version, app version, and steps to reproduce.</p>
+        </div>
+      </details>
+
+      <details class="group bg-white rounded-2xl border border-cream-dark p-6">
+        <summary class="flex justify-between items-center font-bold text-navy cursor-pointer list-none">
+          Subscription, billing and refunds
+          <span class="text-gold text-2xl group-open:rotate-45 transition-transform">+</span>
+        </summary>
+        <div class="mt-4 text-navy/70 leading-relaxed text-sm space-y-2">
+          <p>All subscriptions are processed through the Apple App Store. To manage, pause, or cancel: open the App Store &rarr; tap your profile photo &rarr; Subscriptions &rarr; CaddiQ.</p>
+          <p>Refund requests are handled by Apple at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener" class="text-sage underline">reportaproblem.apple.com</a>. Where Australian Consumer Law guarantees apply, contact us directly at <a href="mailto:support@caddiq.com.au" class="text-sage underline">support@caddiq.com.au</a>.</p>
+        </div>
+      </details>
+
+    </div>
+
+    <!-- CONTACT BLOCK -->
+    <div class="bg-navy text-cream rounded-3xl p-8 md:p-10">
+      <h2 class="text-2xl font-extrabold mb-3">Still need help?</h2>
+      <p class="text-cream/80 mb-6">We're a small Brisbane team and we read every email. Drop us a line and we'll get back to you within one business day.</p>
+      <div class="space-y-1 text-cream/90 text-sm">
+        <div><strong class="text-cream">General support:</strong> <a href="mailto:support@caddiq.com.au" class="text-gold hover:text-gold-light underline">support@caddiq.com.au</a></div>
+        <div><strong class="text-cream">Bug reports:</strong> <a href="mailto:bugs@caddiq.com.au" class="text-gold hover:text-gold-light underline">bugs@caddiq.com.au</a></div>
+        <div><strong class="text-cream">Privacy &amp; data:</strong> <a href="mailto:privacy@caddiq.com.au" class="text-gold hover:text-gold-light underline">privacy@caddiq.com.au</a></div>
+        <div><strong class="text-cream">Beta feedback:</strong> <a href="mailto:beta@caddiq.com.au" class="text-gold hover:text-gold-light underline">beta@caddiq.com.au</a></div>
+        <div><strong class="text-cream">Legal &amp; commercial:</strong> <a href="mailto:legal@caddiq.com.au" class="text-gold hover:text-gold-light underline">legal@caddiq.com.au</a></div>
+      </div>
+      <div class="mt-6 pt-6 border-t border-cream/20 text-cream/60 text-xs">
+        UJENGA PTY LTD &middot; ABN 97 667 735 506 &middot; Moggill QLD 4070, Australia
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-navy text-cream/70 py-10 mt-16 border-t border-cream/10">
+    <div class="max-w-6xl mx-auto px-6 text-center text-xs">
+      &copy; <span id="year"></span> UJENGA PTY LTD &middot; ABN 97 667 735 506 &middot;
+      <a href="/" class="hover:text-gold">Home</a> &middot;
+      <a href="/privacy.html" class="hover:text-gold">Privacy</a> &middot;
+      <a href="/terms.html" class="hover:text-gold">Terms</a>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
