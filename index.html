@@ -3,41 +3,36 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CaddiQ — AI Swing Intelligence</title>
-  <meta name="description" content="Record your swing. Get AI coaching. Play better golf. CaddiQ analyses your swing with AI and gives you pro-quality feedback — on every club, anywhere." />
-  <meta name="theme-color" content="#1B2B4B" />
+  <title>CaddiQ — Smart Golf Assistant</title>
+  <meta name="description" content="Record your swing. Get AI coaching. Play better golf. CaddiQ is your smart golf assistant — on every club, anywhere." />
+  <meta name="theme-color" content="#0FA58E" />
 
-  <!-- Open Graph -->
-  <meta property="og:title" content="CaddiQ — AI Swing Intelligence" />
+  <meta property="og:title" content="CaddiQ — Smart Golf Assistant" />
   <meta property="og:description" content="Record your swing. Get AI coaching. Play better golf." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://caddiq.com.au" />
-  <meta property="og:image" content="/assets/og-image.png" />
+  <meta property="og:image" content="/assets/splash.png" />
 
-  <!-- Favicons -->
   <link rel="icon" type="image/png" href="/assets/favicon.png" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
 
-  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            navy: { DEFAULT: '#1B2B4B', dark: '#141F36', light: '#2A3F6B' },
-            sage: { DEFAULT: '#5A7A5A', dark: '#3D5C3D', light: '#7A9A7A' },
-            gold: { DEFAULT: '#D4A853', dark: '#C4983F', light: '#E4C078' },
-            cream: { DEFAULT: '#FAF7F2', dark: '#F0EBE1' },
+            teal: { DEFAULT: '#0FA58E', dark: '#0A8472', light: '#3BBFA8' },
+            mint: { DEFAULT: '#4FBE5E', dark: '#3AA046', light: '#7ED088' },
+            red:  { DEFAULT: '#E8424A', dark: '#C4353C', light: '#F06A71' },
+            ink:  { DEFAULT: '#0A0A0A', soft: '#2B2B2B', muted: '#6B6B6B' },
+            sand: { DEFAULT: '#F8FAF9', dark: '#EEF2F0' },
           },
-          fontFamily: {
-            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
-          },
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
         },
       },
     };
@@ -45,68 +40,73 @@
 
   <style>
     html { scroll-behavior: smooth; }
-    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; }
-    .hero-gradient {
-      background:
-        radial-gradient(ellipse 90% 60% at 50% 0%, rgba(90, 122, 90, 0.20) 0%, transparent 60%),
-        radial-gradient(ellipse 70% 50% at 80% 40%, rgba(212, 168, 83, 0.15) 0%, transparent 60%),
-        linear-gradient(180deg, #141F36 0%, #1B2B4B 60%, #141F36 100%);
+    body { font-family: 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+
+    .brand-gradient {
+      background: linear-gradient(135deg, #0FA58E 0%, #4FBE5E 100%);
     }
-    .text-gradient-gold {
-      background: linear-gradient(135deg, #E4C078 0%, #D4A853 50%, #C4983F 100%);
+    .text-brand-gradient {
+      background: linear-gradient(135deg, #0FA58E 0%, #4FBE5E 100%);
       -webkit-background-clip: text;
       background-clip: text;
       -webkit-text-fill-color: transparent;
     }
-    .fade-up { opacity: 0; transform: translateY(20px); transition: opacity 0.8s ease, transform 0.8s ease; }
-    .fade-up.visible { opacity: 1; transform: translateY(0); }
+    .hero-bg {
+      background:
+        radial-gradient(ellipse 80% 60% at 20% 20%, rgba(15, 165, 142, 0.08) 0%, transparent 60%),
+        radial-gradient(ellipse 70% 50% at 85% 40%, rgba(79, 190, 94, 0.08) 0%, transparent 60%),
+        #FFFFFF;
+    }
+    .ring-brand {
+      box-shadow: 0 1px 2px rgba(10,10,10,0.05), 0 0 0 1px rgba(15, 165, 142, 0.1);
+    }
   </style>
 </head>
 
-<body class="bg-cream text-[#2C2C2C]">
+<body class="bg-white text-ink">
 
   <!-- ============ NAV ============ -->
-  <header class="fixed top-0 left-0 right-0 z-50 bg-cream/85 backdrop-blur-md border-b border-cream-dark/60">
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/85 backdrop-blur-md border-b border-sand-dark">
     <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
       <a href="/" class="flex items-center gap-2.5">
         <img src="/assets/logo.png" alt="CaddiQ" class="h-9 w-9 object-contain" />
-        <span class="font-bold text-lg text-navy tracking-tight">CaddiQ</span>
+        <span class="font-extrabold text-lg text-ink tracking-tight">CADDI<span class="text-red">Q</span></span>
       </a>
-      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-navy/80">
-        <a href="#how" class="hover:text-navy transition">How it works</a>
-        <a href="#features" class="hover:text-navy transition">Features</a>
-        <a href="#who" class="hover:text-navy transition">Who it's for</a>
-        <a href="#faq" class="hover:text-navy transition">FAQ</a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-ink-soft">
+        <a href="#how" class="hover:text-teal transition">How it works</a>
+        <a href="#features" class="hover:text-teal transition">Features</a>
+        <a href="#who" class="hover:text-teal transition">Who it's for</a>
+        <a href="#faq" class="hover:text-teal transition">FAQ</a>
       </nav>
-      <a href="#waitlist" class="bg-navy text-cream px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-navy-light transition shadow-sm">
+      <a href="#waitlist" class="brand-gradient text-white px-5 py-2.5 rounded-full text-sm font-semibold hover:opacity-95 transition shadow-sm">
         Join the Beta
       </a>
     </div>
   </header>
 
   <!-- ============ HERO ============ -->
-  <section class="hero-gradient pt-32 pb-24 md:pt-40 md:pb-32 text-cream relative overflow-hidden">
+  <section class="hero-bg pt-32 pb-20 md:pt-40 md:pb-28 relative overflow-hidden">
     <div class="max-w-5xl mx-auto px-6 text-center relative z-10">
-      <div class="inline-flex items-center gap-2 bg-cream/10 border border-cream/20 rounded-full px-4 py-1.5 text-xs font-semibold text-gold-light mb-8 backdrop-blur">
-        <span class="w-1.5 h-1.5 rounded-full bg-gold animate-pulse"></span>
+      <div class="inline-flex items-center gap-2 bg-teal/10 border border-teal/20 rounded-full px-4 py-1.5 text-xs font-semibold text-teal-dark mb-8">
+        <span class="w-1.5 h-1.5 rounded-full bg-red animate-pulse"></span>
         NOW IN PRIVATE BETA — JOIN THE WAITLIST
       </div>
 
-      <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight leading-[1.05] mb-6">
+      <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight leading-[1.05] mb-6 text-ink">
         Record your swing.<br />
-        <span class="text-gradient-gold">Get AI coaching.</span><br />
+        <span class="text-brand-gradient">Get AI coaching.</span><br />
         Play better golf.
       </h1>
 
-      <p class="text-lg md:text-xl text-cream/75 max-w-2xl mx-auto mb-10 leading-relaxed">
-        CaddiQ analyses your swing with AI and delivers pro-quality feedback — stance, rotation, swing plane, even injury risk. On every club, anywhere.
+      <p class="text-lg md:text-xl text-ink-muted max-w-2xl mx-auto mb-10 leading-relaxed">
+        CaddiQ is your smart golf assistant — analyse your swing with AI and get pro-quality feedback on stance, rotation, swing plane, even injury risk. On every club, anywhere.
       </p>
 
       <div class="flex flex-col sm:flex-row gap-3 justify-center items-center">
-        <a href="#waitlist" class="bg-gold text-navy px-8 py-4 rounded-full font-bold shadow-lg hover:bg-gold-light transition w-full sm:w-auto text-center">
+        <a href="#waitlist" class="brand-gradient text-white px-8 py-4 rounded-full font-bold shadow-lg hover:opacity-95 transition w-full sm:w-auto text-center">
           Join the Beta — Free
         </a>
-        <a href="#how" class="text-cream/90 px-6 py-4 font-medium hover:text-cream transition flex items-center gap-2">
+        <a href="#how" class="text-ink-soft px-6 py-4 font-medium hover:text-teal transition flex items-center gap-2">
           See how it works
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
             <path d="M5 12h14M13 5l7 7-7 7" />
@@ -114,173 +114,166 @@
         </a>
       </div>
 
-      <!-- Hero visual: phone mockup representation -->
-      <div class="mt-20 relative max-w-sm mx-auto">
-        <div class="absolute -inset-8 bg-gold/10 blur-3xl rounded-full"></div>
-        <div class="relative bg-navy-dark rounded-[2.5rem] p-2 shadow-2xl ring-1 ring-cream/10">
-          <div class="bg-cream rounded-[2rem] overflow-hidden aspect-[9/19.5] flex items-center justify-center">
-            <img src="/assets/splash.png" alt="CaddiQ app preview" class="w-full h-full object-cover" />
-          </div>
-        </div>
+      <!-- Hero logo visual -->
+      <div class="mt-20 relative max-w-md mx-auto">
+        <div class="absolute -inset-10 bg-teal/8 blur-3xl rounded-full"></div>
+        <img src="/assets/splash.png" alt="CaddiQ — Smart Golf Assistant" class="relative w-full h-auto" />
       </div>
     </div>
   </section>
 
   <!-- ============ HOW IT WORKS ============ -->
-  <section id="how" class="py-24 md:py-32 bg-cream">
+  <section id="how" class="py-24 md:py-32 bg-sand">
     <div class="max-w-6xl mx-auto px-6">
       <div class="text-center mb-20">
-        <div class="text-sm font-bold text-sage tracking-widest uppercase mb-3">How it works</div>
-        <h2 class="text-4xl md:text-5xl font-extrabold text-navy tracking-tight">Three steps. Two minutes.</h2>
+        <div class="text-sm font-bold text-teal tracking-widest uppercase mb-3">How it works</div>
+        <h2 class="text-4xl md:text-5xl font-extrabold text-ink tracking-tight">Three steps. Two minutes.</h2>
       </div>
 
       <div class="grid md:grid-cols-3 gap-8 md:gap-4">
-        <!-- Step 1 -->
-        <div class="relative bg-white rounded-3xl p-8 border border-cream-dark shadow-sm">
-          <div class="w-14 h-14 rounded-2xl bg-sage/10 flex items-center justify-center mb-6">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#5A7A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <div class="relative bg-white rounded-3xl p-8 border border-sand-dark shadow-sm">
+          <div class="w-14 h-14 rounded-2xl bg-teal/10 flex items-center justify-center mb-6">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0FA58E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
               <circle cx="12" cy="13" r="4"/>
             </svg>
           </div>
-          <div class="text-xs font-bold text-gold tracking-widest mb-2">STEP 01</div>
-          <h3 class="text-xl font-bold text-navy mb-3">Record</h3>
-          <p class="text-navy/70 leading-relaxed">Prop your phone up, hit five swings. Face-on or down-the-line. No extra gear.</p>
+          <div class="text-xs font-bold text-mint-dark tracking-widest mb-2">STEP 01</div>
+          <h3 class="text-xl font-bold text-ink mb-3">Record</h3>
+          <p class="text-ink-muted leading-relaxed">Prop your phone up, hit five swings. Face-on or down-the-line. No extra gear.</p>
         </div>
 
-        <!-- Step 2 -->
-        <div class="relative bg-white rounded-3xl p-8 border border-cream-dark shadow-sm md:mt-8">
-          <div class="w-14 h-14 rounded-2xl bg-gold/15 flex items-center justify-center mb-6">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C4983F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <div class="relative bg-white rounded-3xl p-8 border border-sand-dark shadow-sm md:mt-8">
+          <div class="w-14 h-14 rounded-2xl bg-mint/15 flex items-center justify-center mb-6">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#3AA046" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="12" cy="12" r="3"/>
               <path d="M12 1v6M12 17v6M4.22 4.22l4.24 4.24M15.54 15.54l4.24 4.24M1 12h6M17 12h6M4.22 19.78l4.24-4.24M15.54 8.46l4.24-4.24"/>
             </svg>
           </div>
-          <div class="text-xs font-bold text-gold tracking-widest mb-2">STEP 02</div>
-          <h3 class="text-xl font-bold text-navy mb-3">Analyse</h3>
-          <p class="text-navy/70 leading-relaxed">AI reviews stance, rotation, swing plane, takeaway and follow-through — frame by frame.</p>
+          <div class="text-xs font-bold text-mint-dark tracking-widest mb-2">STEP 02</div>
+          <h3 class="text-xl font-bold text-ink mb-3">Analyse</h3>
+          <p class="text-ink-muted leading-relaxed">AI reviews stance, rotation, swing plane, takeaway and follow-through — frame by frame.</p>
         </div>
 
-        <!-- Step 3 -->
-        <div class="relative bg-white rounded-3xl p-8 border border-cream-dark shadow-sm md:mt-16">
-          <div class="w-14 h-14 rounded-2xl bg-navy/10 flex items-center justify-center mb-6">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1B2B4B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <div class="relative bg-white rounded-3xl p-8 border border-sand-dark shadow-sm md:mt-16">
+          <div class="w-14 h-14 rounded-2xl bg-red/10 flex items-center justify-center mb-6">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#E8424A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
               <polyline points="17 6 23 6 23 12"/>
             </svg>
           </div>
-          <div class="text-xs font-bold text-gold tracking-widest mb-2">STEP 03</div>
-          <h3 class="text-xl font-bold text-navy mb-3">Improve</h3>
-          <p class="text-navy/70 leading-relaxed">Coach's notes, a score for each swing component, and a drill library tuned to what you need.</p>
+          <div class="text-xs font-bold text-mint-dark tracking-widest mb-2">STEP 03</div>
+          <h3 class="text-xl font-bold text-ink mb-3">Improve</h3>
+          <p class="text-ink-muted leading-relaxed">Coach's notes, a score for each swing component, and a drill library tuned to what you need.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ============ FEATURES ============ -->
-  <section id="features" class="py-24 md:py-32 bg-navy text-cream relative overflow-hidden">
-    <div class="absolute inset-0 opacity-10">
-      <div class="absolute top-0 right-0 w-[500px] h-[500px] rounded-full bg-sage blur-3xl"></div>
-      <div class="absolute bottom-0 left-0 w-[500px] h-[500px] rounded-full bg-gold blur-3xl"></div>
+  <section id="features" class="py-24 md:py-32 bg-ink text-white relative overflow-hidden">
+    <div class="absolute inset-0 opacity-30">
+      <div class="absolute top-0 right-0 w-[500px] h-[500px] rounded-full bg-teal blur-3xl"></div>
+      <div class="absolute bottom-0 left-0 w-[500px] h-[500px] rounded-full bg-mint blur-3xl"></div>
     </div>
 
     <div class="max-w-6xl mx-auto px-6 relative">
       <div class="text-center mb-20">
-        <div class="text-sm font-bold text-gold tracking-widest uppercase mb-3">Features</div>
+        <div class="text-sm font-bold text-mint tracking-widest uppercase mb-3">Features</div>
         <h2 class="text-4xl md:text-5xl font-extrabold tracking-tight">Built for every golfer.</h2>
-        <p class="text-cream/70 text-lg mt-4 max-w-2xl mx-auto">Professional-grade swing analysis without the $200 coaching session — or the week-long wait.</p>
+        <p class="text-white/70 text-lg mt-4 max-w-2xl mx-auto">Professional-grade swing analysis without the $200 coaching session — or the week-long wait.</p>
       </div>
 
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <div class="bg-cream/5 border border-cream/10 rounded-2xl p-7 hover:bg-cream/10 transition">
-          <div class="w-11 h-11 rounded-xl bg-gold/20 flex items-center justify-center mb-5">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D4A853" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-7 hover:bg-white/10 transition">
+          <div class="w-11 h-11 rounded-xl bg-teal/20 flex items-center justify-center mb-5">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3BBFA8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
           </div>
           <h3 class="font-bold text-lg mb-2">Component scoring</h3>
-          <p class="text-cream/70 text-sm leading-relaxed">Stance, body rotation, swing plane, arm position, takeaway, follow-through — each scored 0–100.</p>
+          <p class="text-white/70 text-sm leading-relaxed">Stance, body rotation, swing plane, arm position, takeaway, follow-through — each scored 0–100.</p>
         </div>
 
-        <div class="bg-cream/5 border border-cream/10 rounded-2xl p-7 hover:bg-cream/10 transition">
-          <div class="w-11 h-11 rounded-xl bg-sage/20 flex items-center justify-center mb-5">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7A9A7A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-7 hover:bg-white/10 transition">
+          <div class="w-11 h-11 rounded-xl bg-mint/20 flex items-center justify-center mb-5">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7ED088" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
           </div>
           <h3 class="font-bold text-lg mb-2">Coach's notes</h3>
-          <p class="text-cream/70 text-sm leading-relaxed">Plain-language feedback on what's working and what's not — prioritised, actionable, no jargon.</p>
+          <p class="text-white/70 text-sm leading-relaxed">Plain-language feedback on what's working and what's not — prioritised, actionable, no jargon.</p>
         </div>
 
-        <div class="bg-cream/5 border border-cream/10 rounded-2xl p-7 hover:bg-cream/10 transition">
-          <div class="w-11 h-11 rounded-xl bg-[#C97B4B]/20 flex items-center justify-center mb-5">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C97B4B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0zM12 9v4M12 17h.01"/></svg>
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-7 hover:bg-white/10 transition">
+          <div class="w-11 h-11 rounded-xl bg-red/20 flex items-center justify-center mb-5">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F06A71" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0zM12 9v4M12 17h.01"/></svg>
           </div>
           <h3 class="font-bold text-lg mb-2">Injury watch</h3>
-          <p class="text-cream/70 text-sm leading-relaxed">Flags movements likely to cause lower-back, shoulder or wrist stress. Swing better, play longer.</p>
+          <p class="text-white/70 text-sm leading-relaxed">Flags movements likely to cause lower-back, shoulder or wrist stress. Swing better, play longer.</p>
         </div>
 
-        <div class="bg-cream/5 border border-cream/10 rounded-2xl p-7 hover:bg-cream/10 transition">
-          <div class="w-11 h-11 rounded-xl bg-gold/20 flex items-center justify-center mb-5">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D4A853" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-7 hover:bg-white/10 transition">
+          <div class="w-11 h-11 rounded-xl bg-teal/20 flex items-center justify-center mb-5">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3BBFA8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
           </div>
           <h3 class="font-bold text-lg mb-2">Progress tracking</h3>
-          <p class="text-cream/70 text-sm leading-relaxed">See your score move over weeks. Every session becomes data that compounds.</p>
+          <p class="text-white/70 text-sm leading-relaxed">See your score move over weeks. Every session becomes data that compounds.</p>
         </div>
 
-        <div class="bg-cream/5 border border-cream/10 rounded-2xl p-7 hover:bg-cream/10 transition">
-          <div class="w-11 h-11 rounded-xl bg-sage/20 flex items-center justify-center mb-5">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7A9A7A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-7 hover:bg-white/10 transition">
+          <div class="w-11 h-11 rounded-xl bg-mint/20 flex items-center justify-center mb-5">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7ED088" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
           </div>
           <h3 class="font-bold text-lg mb-2">Drill library</h3>
-          <p class="text-cream/70 text-sm leading-relaxed">Targeted drills matched to your weak spots. From hip mobility to swing plane fixes.</p>
+          <p class="text-white/70 text-sm leading-relaxed">Targeted drills matched to your weak spots. From hip mobility to swing plane fixes.</p>
         </div>
 
-        <div class="bg-cream/5 border border-cream/10 rounded-2xl p-7 hover:bg-cream/10 transition">
-          <div class="w-11 h-11 rounded-xl bg-navy-light/40 flex items-center justify-center mb-5">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E4C078" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12" y2="18"/></svg>
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-7 hover:bg-white/10 transition">
+          <div class="w-11 h-11 rounded-xl bg-red/20 flex items-center justify-center mb-5">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F06A71" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12" y2="18"/></svg>
           </div>
           <h3 class="font-bold text-lg mb-2">Privacy-first</h3>
-          <p class="text-cream/70 text-sm leading-relaxed">Your swing videos are yours. Encrypted, never sold, deletable on demand.</p>
+          <p class="text-white/70 text-sm leading-relaxed">Your swing videos are yours. Encrypted, never sold, deletable on demand.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ============ WHO IT'S FOR ============ -->
-  <section id="who" class="py-24 md:py-32 bg-cream">
+  <section id="who" class="py-24 md:py-32 bg-white">
     <div class="max-w-5xl mx-auto px-6">
       <div class="text-center mb-16">
-        <div class="text-sm font-bold text-sage tracking-widest uppercase mb-3">Who it's for</div>
-        <h2 class="text-4xl md:text-5xl font-extrabold text-navy tracking-tight">Whatever your handicap.</h2>
+        <div class="text-sm font-bold text-teal tracking-widest uppercase mb-3">Who it's for</div>
+        <h2 class="text-4xl md:text-5xl font-extrabold text-ink tracking-tight">Whatever your handicap.</h2>
       </div>
 
       <div class="grid md:grid-cols-3 gap-6">
-        <div class="bg-white rounded-2xl p-7 border border-cream-dark">
-          <div class="text-5xl font-extrabold text-gold mb-4">24+</div>
-          <h3 class="font-bold text-navy text-lg mb-2">New to the game</h3>
-          <p class="text-navy/70 text-sm leading-relaxed">Build solid fundamentals with clear feedback — no awkward lessons, no jargon you don't follow.</p>
+        <div class="bg-sand rounded-2xl p-7 border border-sand-dark">
+          <div class="text-5xl font-extrabold text-teal mb-4">24+</div>
+          <h3 class="font-bold text-ink text-lg mb-2">New to the game</h3>
+          <p class="text-ink-muted text-sm leading-relaxed">Build solid fundamentals with clear feedback — no awkward lessons, no jargon you don't follow.</p>
         </div>
-        <div class="bg-white rounded-2xl p-7 border border-cream-dark">
-          <div class="text-5xl font-extrabold text-sage mb-4">10–23</div>
-          <h3 class="font-bold text-navy text-lg mb-2">Working on it</h3>
-          <p class="text-navy/70 text-sm leading-relaxed">Shave strokes by spotting and fixing the one or two mechanics holding you back.</p>
+        <div class="bg-sand rounded-2xl p-7 border border-sand-dark">
+          <div class="text-5xl font-extrabold text-mint-dark mb-4">10–23</div>
+          <h3 class="font-bold text-ink text-lg mb-2">Working on it</h3>
+          <p class="text-ink-muted text-sm leading-relaxed">Shave strokes by spotting and fixing the one or two mechanics holding you back.</p>
         </div>
-        <div class="bg-white rounded-2xl p-7 border border-cream-dark">
-          <div class="text-5xl font-extrabold text-navy mb-4">&lt;10</div>
-          <h3 class="font-bold text-navy text-lg mb-2">Single digits</h3>
-          <p class="text-navy/70 text-sm leading-relaxed">Fine-tune between coaching sessions. Keep the form dialled in on the range and on the go.</p>
+        <div class="bg-sand rounded-2xl p-7 border border-sand-dark">
+          <div class="text-5xl font-extrabold text-red mb-4">&lt;10</div>
+          <h3 class="font-bold text-ink text-lg mb-2">Single digits</h3>
+          <p class="text-ink-muted text-sm leading-relaxed">Fine-tune between coaching sessions. Keep the form dialled in on the range and on the go.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ============ WAITLIST ============ -->
-  <section id="waitlist" class="py-24 md:py-32 bg-sage-dark text-cream relative overflow-hidden">
-    <div class="absolute inset-0 opacity-20">
-      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] rounded-full bg-gold blur-3xl"></div>
+  <section id="waitlist" class="py-24 md:py-32 brand-gradient text-white relative overflow-hidden">
+    <div class="absolute inset-0 opacity-20 pointer-events-none">
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] rounded-full bg-white blur-3xl"></div>
     </div>
 
     <div class="max-w-2xl mx-auto px-6 text-center relative">
-      <div class="text-sm font-bold text-gold tracking-widest uppercase mb-3">Private beta</div>
+      <div class="text-sm font-bold text-white/90 tracking-widest uppercase mb-3">Private beta</div>
       <h2 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-5">Be first on the tee.</h2>
-      <p class="text-cream/80 text-lg mb-10 leading-relaxed">Join the CaddiQ beta waitlist. We'll let you know the moment TestFlight opens on iPhone.</p>
+      <p class="text-white/85 text-lg mb-10 leading-relaxed">Join the CaddiQ beta waitlist. We'll let you know the moment TestFlight opens on iPhone.</p>
 
       <form id="waitlist-form" class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto" onsubmit="handleWaitlist(event)">
         <input
@@ -288,116 +281,116 @@
           name="email"
           required
           placeholder="you@example.com"
-          class="flex-1 bg-cream/10 border border-cream/20 rounded-full px-6 py-4 text-cream placeholder-cream/50 focus:outline-none focus:border-gold focus:bg-cream/15 transition"
+          class="flex-1 bg-white/15 border border-white/25 rounded-full px-6 py-4 text-white placeholder-white/60 focus:outline-none focus:border-white focus:bg-white/20 transition"
         />
         <button
           type="submit"
-          class="bg-gold text-navy px-8 py-4 rounded-full font-bold hover:bg-gold-light transition shadow-lg"
+          class="bg-white text-teal-dark px-8 py-4 rounded-full font-bold hover:bg-sand transition shadow-lg"
         >
           Join the list
         </button>
       </form>
 
-      <p id="waitlist-status" class="text-cream/70 text-sm mt-6 min-h-[20px]"></p>
+      <p id="waitlist-status" class="text-white/90 text-sm mt-6 min-h-[20px]"></p>
 
-      <p class="text-cream/50 text-xs mt-10">No spam. No shared data. Unsubscribe any time. See our <a href="/privacy.html" class="underline hover:text-gold">Privacy Policy</a>.</p>
+      <p class="text-white/60 text-xs mt-10">No spam. No shared data. Unsubscribe any time. See our <a href="/privacy.html" class="underline hover:text-white">Privacy Policy</a>.</p>
     </div>
   </section>
 
   <!-- ============ FAQ ============ -->
-  <section id="faq" class="py-24 md:py-32 bg-cream">
+  <section id="faq" class="py-24 md:py-32 bg-sand">
     <div class="max-w-3xl mx-auto px-6">
       <div class="text-center mb-16">
-        <div class="text-sm font-bold text-sage tracking-widest uppercase mb-3">FAQ</div>
-        <h2 class="text-4xl md:text-5xl font-extrabold text-navy tracking-tight">Questions, answered.</h2>
+        <div class="text-sm font-bold text-teal tracking-widest uppercase mb-3">FAQ</div>
+        <h2 class="text-4xl md:text-5xl font-extrabold text-ink tracking-tight">Questions, answered.</h2>
       </div>
 
       <div class="space-y-3">
-        <details class="group bg-white rounded-2xl border border-cream-dark p-6 cursor-pointer">
-          <summary class="flex justify-between items-center font-bold text-navy list-none">
+        <details class="group bg-white rounded-2xl border border-sand-dark p-6 cursor-pointer">
+          <summary class="flex justify-between items-center font-bold text-ink list-none">
             When will CaddiQ launch?
-            <span class="text-gold text-2xl group-open:rotate-45 transition-transform">+</span>
+            <span class="text-teal text-2xl group-open:rotate-45 transition-transform">+</span>
           </summary>
-          <p class="mt-4 text-navy/70 leading-relaxed">CaddiQ is in private beta through 2026. Join the waitlist to get an invitation the moment TestFlight opens on iPhone.</p>
+          <p class="mt-4 text-ink-muted leading-relaxed">CaddiQ is in private beta through 2026. Join the waitlist to get an invitation the moment TestFlight opens on iPhone.</p>
         </details>
 
-        <details class="group bg-white rounded-2xl border border-cream-dark p-6 cursor-pointer">
-          <summary class="flex justify-between items-center font-bold text-navy list-none">
+        <details class="group bg-white rounded-2xl border border-sand-dark p-6 cursor-pointer">
+          <summary class="flex justify-between items-center font-bold text-ink list-none">
             What do I need to use it?
-            <span class="text-gold text-2xl group-open:rotate-45 transition-transform">+</span>
+            <span class="text-teal text-2xl group-open:rotate-45 transition-transform">+</span>
           </summary>
-          <p class="mt-4 text-navy/70 leading-relaxed">An iPhone (iOS 17 or later), somewhere to prop it up 3–4 metres from where you'll swing, and a club. That's it.</p>
+          <p class="mt-4 text-ink-muted leading-relaxed">An iPhone (iOS 17 or later), somewhere to prop it up 3–4 metres from where you'll swing, and a club. That's it.</p>
         </details>
 
-        <details class="group bg-white rounded-2xl border border-cream-dark p-6 cursor-pointer">
-          <summary class="flex justify-between items-center font-bold text-navy list-none">
+        <details class="group bg-white rounded-2xl border border-sand-dark p-6 cursor-pointer">
+          <summary class="flex justify-between items-center font-bold text-ink list-none">
             How accurate is the AI?
-            <span class="text-gold text-2xl group-open:rotate-45 transition-transform">+</span>
+            <span class="text-teal text-2xl group-open:rotate-45 transition-transform">+</span>
           </summary>
-          <p class="mt-4 text-navy/70 leading-relaxed">CaddiQ uses Anthropic's Claude vision models to analyse your swing mechanics against coaching best-practice. It's excellent at spotting deviations and explaining them in plain English — but it's not a replacement for a qualified coach for competitive players.</p>
+          <p class="mt-4 text-ink-muted leading-relaxed">CaddiQ uses Anthropic's Claude vision models to analyse your swing mechanics against coaching best-practice. It's excellent at spotting deviations and explaining them in plain English — but it's not a replacement for a qualified coach for competitive players.</p>
         </details>
 
-        <details class="group bg-white rounded-2xl border border-cream-dark p-6 cursor-pointer">
-          <summary class="flex justify-between items-center font-bold text-navy list-none">
+        <details class="group bg-white rounded-2xl border border-sand-dark p-6 cursor-pointer">
+          <summary class="flex justify-between items-center font-bold text-ink list-none">
             What happens to my videos?
-            <span class="text-gold text-2xl group-open:rotate-45 transition-transform">+</span>
+            <span class="text-teal text-2xl group-open:rotate-45 transition-transform">+</span>
           </summary>
-          <p class="mt-4 text-navy/70 leading-relaxed">They're encrypted in transit and at rest, processed for analysis, and stored only in your account. You can delete any session — or your entire account — at any time. We never sell or share your data. Full detail in our <a href="/privacy.html" class="text-sage underline hover:text-sage-dark">Privacy Policy</a>.</p>
+          <p class="mt-4 text-ink-muted leading-relaxed">They're encrypted in transit and at rest, processed for analysis, and stored only in your account. You can delete any session — or your entire account — at any time. We never sell or share your data. Full detail in our <a href="/privacy.html" class="text-teal underline hover:text-teal-dark">Privacy Policy</a>.</p>
         </details>
 
-        <details class="group bg-white rounded-2xl border border-cream-dark p-6 cursor-pointer">
-          <summary class="flex justify-between items-center font-bold text-navy list-none">
+        <details class="group bg-white rounded-2xl border border-sand-dark p-6 cursor-pointer">
+          <summary class="flex justify-between items-center font-bold text-ink list-none">
             What will it cost?
-            <span class="text-gold text-2xl group-open:rotate-45 transition-transform">+</span>
+            <span class="text-teal text-2xl group-open:rotate-45 transition-transform">+</span>
           </summary>
-          <p class="mt-4 text-navy/70 leading-relaxed">Beta is free. At launch there will be a free tier with limited sessions per month and a paid subscription for unlimited swings, drill library, and progress analytics. Exact pricing will be announced ahead of TestFlight.</p>
+          <p class="mt-4 text-ink-muted leading-relaxed">Beta is free. At launch there will be a free tier with limited sessions per month and a paid subscription for unlimited swings, drill library, and progress analytics. Exact pricing will be announced ahead of TestFlight.</p>
         </details>
 
-        <details class="group bg-white rounded-2xl border border-cream-dark p-6 cursor-pointer">
-          <summary class="flex justify-between items-center font-bold text-navy list-none">
+        <details class="group bg-white rounded-2xl border border-sand-dark p-6 cursor-pointer">
+          <summary class="flex justify-between items-center font-bold text-ink list-none">
             Who's behind CaddiQ?
-            <span class="text-gold text-2xl group-open:rotate-45 transition-transform">+</span>
+            <span class="text-teal text-2xl group-open:rotate-45 transition-transform">+</span>
           </summary>
-          <p class="mt-4 text-navy/70 leading-relaxed">CaddiQ is built by uJenga Pty Ltd, an Australian company based in Brisbane. We build specialist software for technical industries — and we happen to play a lot of golf.</p>
+          <p class="mt-4 text-ink-muted leading-relaxed">CaddiQ is built by uJenga Pty Ltd, an Australian company based in Brisbane. We build specialist software for technical industries — and we happen to play a lot of golf.</p>
         </details>
       </div>
     </div>
   </section>
 
   <!-- ============ FOOTER ============ -->
-  <footer class="bg-navy text-cream/70 pt-16 pb-10 border-t border-navy-light/20">
+  <footer class="bg-ink text-white/70 pt-16 pb-10">
     <div class="max-w-6xl mx-auto px-6">
       <div class="grid md:grid-cols-4 gap-10 mb-12">
         <div class="md:col-span-2">
           <div class="flex items-center gap-2.5 mb-4">
             <img src="/assets/logo.png" alt="CaddiQ" class="h-10 w-10 object-contain" />
-            <span class="font-bold text-xl text-cream tracking-tight">CaddiQ</span>
+            <span class="font-extrabold text-xl text-white tracking-tight">CADDI<span class="text-red-light">Q</span></span>
           </div>
-          <p class="text-sm leading-relaxed max-w-md">AI swing intelligence for golfers at every level. Built in Brisbane, Australia by <a href="https://ujenga.com.au" class="text-gold hover:text-gold-light underline">uJenga Pty Ltd</a>.</p>
+          <p class="text-sm leading-relaxed max-w-md">Smart golf assistant for players at every level. Built in Brisbane, Australia by <a href="https://ujenga.com.au" class="text-mint hover:text-mint-light underline">uJenga Pty Ltd</a>.</p>
         </div>
 
         <div>
-          <h4 class="text-cream font-bold text-sm mb-4 tracking-wide">Product</h4>
+          <h4 class="text-white font-bold text-sm mb-4 tracking-wide">Product</h4>
           <ul class="space-y-2 text-sm">
-            <li><a href="#how" class="hover:text-gold transition">How it works</a></li>
-            <li><a href="#features" class="hover:text-gold transition">Features</a></li>
-            <li><a href="#faq" class="hover:text-gold transition">FAQ</a></li>
-            <li><a href="#waitlist" class="hover:text-gold transition">Join Beta</a></li>
+            <li><a href="#how" class="hover:text-mint transition">How it works</a></li>
+            <li><a href="#features" class="hover:text-mint transition">Features</a></li>
+            <li><a href="#faq" class="hover:text-mint transition">FAQ</a></li>
+            <li><a href="#waitlist" class="hover:text-mint transition">Join Beta</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="text-cream font-bold text-sm mb-4 tracking-wide">Legal &amp; Support</h4>
+          <h4 class="text-white font-bold text-sm mb-4 tracking-wide">Legal &amp; Support</h4>
           <ul class="space-y-2 text-sm">
-            <li><a href="/privacy.html" class="hover:text-gold transition">Privacy Policy</a></li>
-            <li><a href="/terms.html" class="hover:text-gold transition">Terms of Service</a></li>
-            <li><a href="/support.html" class="hover:text-gold transition">Support</a></li>
-            <li><a href="mailto:hello@caddiq.com.au" class="hover:text-gold transition">Contact</a></li>
+            <li><a href="/privacy.html" class="hover:text-mint transition">Privacy Policy</a></li>
+            <li><a href="/terms.html" class="hover:text-mint transition">Terms of Service</a></li>
+            <li><a href="/support.html" class="hover:text-mint transition">Support</a></li>
+            <li><a href="mailto:hello@caddiq.com.au" class="hover:text-mint transition">Contact</a></li>
           </ul>
         </div>
       </div>
 
-      <div class="border-t border-cream/10 pt-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 text-xs text-cream/50">
+      <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 text-xs text-white/50">
         <div>&copy; <span id="year"></span> UJENGA PTY LTD. ABN 97 667 735 506. All rights reserved.</div>
         <div>Made in Brisbane, Australia.</div>
       </div>
@@ -407,24 +400,18 @@
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    // Waitlist handler — replace FORM_ENDPOINT with your Formspree/ConvertKit/etc endpoint when ready
     function handleWaitlist(e) {
       e.preventDefault();
       const form = e.target;
       const email = form.email.value;
       const status = document.getElementById('waitlist-status');
       status.textContent = 'Adding you...';
-      status.className = 'text-cream/70 text-sm mt-6 min-h-[20px]';
+      status.className = 'text-white/90 text-sm mt-6 min-h-[20px]';
 
-      // PLACEHOLDER: swap for real endpoint (Formspree / Mailchimp / ConvertKit / custom)
-      // fetch('https://formspree.io/f/YOUR_ID', { method: 'POST', body: JSON.stringify({email}), headers: {'Content-Type': 'application/json'} })
-      //   .then(r => r.ok ? success() : failure())
-      //   .catch(failure);
-
-      // Temporary client-side success so the form works today:
+      // PLACEHOLDER: replace with Formspree/Mailchimp/ConvertKit endpoint before launch
       setTimeout(() => {
         status.textContent = "You're on the list. We'll email " + email + " when TestFlight opens.";
-        status.className = 'text-gold text-sm mt-6 min-h-[20px] font-medium';
+        status.className = 'text-white text-sm mt-6 min-h-[20px] font-semibold';
         form.reset();
       }, 600);
     }
